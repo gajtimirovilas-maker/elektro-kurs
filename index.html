@@ -396,7 +396,7 @@ header.off{transform:translateY(-100%)}
 <div>
 <form id="form">
 <input name="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required>
-<input name="contact" placeholder="Телефон или мессенджер" aria-label="Телефон или мессенджер" required>
+<input name="contact" type="tel" inputmode="tel" autocomplete="tel" placeholder="Телефон" aria-label="Телефон" required>
 <select name="group" aria-label="Предпочтительная группа"><option value="Группа 18:00–20:00">Группа 18:00–20:00 · осталось 4 места</option><option value="Группа 20:00–22:00">Группа 20:00–22:00 · осталось 14 мест</option></select>
 <button class="btn">Записаться на курс</button>
 <p id="msg" role="status"></p>
@@ -435,16 +435,23 @@ document.querySelectorAll('.ans button').forEach(btn => btn.addEventListener('cl
 }));
 </script>
 <script>
-// Адрес приёма заявок (Apps Script и т. п.). Пока пуст — заявки никуда не уходят.
-const LEAD_URL = '';
+// Заявки идут тем же путём, что и на ilyas-deshar.ru (Apps Script → Telegram и таблица).
+const LEAD_URL = 'https://script.google.com/macros/s/AKfycbwttODuNplp4nmeT_ixOGZrJTp0wtjw7AQ7RkHC7kRQO9i3mKrbaBEvP0nWfApUbAU-rg/exec';
 document.getElementById('form').addEventListener('submit', async e => {
   e.preventDefault();
   const msg = document.getElementById('msg');
-  if (!LEAD_URL) { msg.textContent = 'Приём заявок ещё не подключён.'; return; }
+  const form = e.target, btn = form.querySelector('button');
+  const phone = form.contact.value.trim();
+  if (phone.replace(/\D/g, '').length < 10) { msg.textContent = 'Укажите телефон полностью.'; return; }
+  btn.disabled = true; msg.textContent = 'Отправляем…';
   try {
-    await fetch(LEAD_URL, {method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(e.target))});
-    e.target.reset(); msg.textContent = 'Заявка отправлена.';
+    await fetch(LEAD_URL, {method: 'POST', mode: 'no-cors', body: new URLSearchParams({
+      name: form.elements.name.value.trim(), phone, pay: 'ЭЛЕКТРОМОНТАЖ · ' + form.group.value,
+      website: '', utm: 'электромонтаж', ref: document.referrer
+    })});
+    form.reset(); msg.textContent = 'Заявка отправлена. Мы свяжемся с вами.';
   } catch { msg.textContent = 'Не удалось отправить. Попробуйте ещё раз.'; }
+  btn.disabled = false;
 });
 </script>
 </body>
