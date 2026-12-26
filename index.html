@@ -177,14 +177,22 @@ footer{background:#eaf5fd;border-top:1px solid #cfe6f6}
 .big{font-size:clamp(40px,5.2vw,70px);white-space:nowrap}
 @media(min-width:861px){.hero{padding:40px 0 56px}}
 @media(max-width:400px){.big{font-size:38px}}
+
+header{transition:transform .25s}
+header.off{transform:translateY(-100%)}
+.chips{display:none}
+@media(max-width:780px){
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px 12px;scrollbar-width:none}
+.chips a{flex:none;font-size:17px;padding:6px 14px;border-radius:30px;border:1px solid #cfe6f6;background:#fff;color:#1d6fa8}
+}
 </style>
 </head>
 <body>
 <header><div class="w">
 <a href="#top"><img src="img/logo.svg" alt="Электромонтаж с расчётом"></a>
-<nav><a href="#program">Программа</a><a href="#teacher">Преподаватель</a><a href="#price">Стоимость</a><a href="#faq">Вопросы</a></nav>
+<nav><a href="#skills">Чему учим</a><a href="#program">Программа</a><a href="#teacher">Преподаватель</a><a href="#price">Стоимость</a><a href="#faq">Вопросы</a></nav>
 <a class="btn" href="#signup">Записаться</a>
-</div></header>
+</div><div class="chips"><a href="#skills">Чему учим</a><a href="#program">Программа</a><a href="#teacher">Преподаватель</a><a href="#price">Стоимость</a><a href="#faq">Вопросы</a><a href="#signup">Заявка</a></div></header>
 
 <main id="top">
 <section class="hero"><div class="w">
@@ -232,7 +240,7 @@ footer{background:#eaf5fd;border-top:1px solid #cfe6f6}
 </div></section>
 
 <section><div class="w">
-<h2>Что вы будете уметь</h2>
+<h2 id="skills">Что вы будете уметь</h2>
 <ol class="learn">
 <li>Считать ток нагрузки и распределять потребителей по линиям и фазам. Понимать, чем различаются амперы, киловатты и киловатт-часы.</li>
 <li>Подбирать сечение кабеля по нагрузке, условиям прокладки и допустимому падению напряжения, а не по правилу «мы всегда так делаем».</li>
@@ -303,6 +311,16 @@ footer{background:#eaf5fd;border-top:1px solid #cfe6f6}
 <footer><div class="w">
 <div>Электромонтаж с расчётом · Грозный, ул. Шейха Алимитаева</div>
 </div></footer>
+<script>
+// шапка прячется при листании вниз и возвращается при листании вверх
+let lastY = 0;
+addEventListener('scroll', () => {
+  const y = Math.max(scrollY, 0);
+  if (Math.abs(y - lastY) < 6) return;
+  document.querySelector('header').classList.toggle('off', y > lastY && y > 140);
+  lastY = y;
+}, {passive: true});
+</script>
 <script>
 // Задача: падение напряжения = 2 · 0,0175 · 100 м · 13 А / сечение (медь, 20 °C)
 const res = document.getElementById('res');
