@@ -188,6 +188,17 @@ header.off{transform:translateY(-100%)}
 
 #teacher .teach + .teach{margin-top:32px}
 @media(max-width:780px){#teacher .teach + .teach{margin-top:20px}#teacher h2{font-size:28px;margin-bottom:16px}}
+
+.badge{display:inline-flex;align-items:center;gap:10px;font-size:18px;padding:8px 18px;border-radius:30px;background:#fff;border:1px solid #cfe6f6;box-shadow:0 6px 16px rgba(46,110,160,.12)}
+.badge i{width:10px;height:10px;border-radius:50%;background:#2faa60}
+.hero h1.shout{font-size:clamp(34px,4.3vw,56px);line-height:1.08;text-transform:uppercase;margin:22px 0 0;max-width:none}
+.shout span{display:block;font-size:1.3em;color:#1d6fa8}
+.hero h1.shout em{font-style:normal;background:linear-gradient(90deg,#1d6fa8,#3fb4e8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin:20px 0 26px;font-size:21px;color:#47617a;max-width:44ch}
+.big-btn{font-size:21px;padding:17px 30px}
+@media(max-width:860px){.badge{font-size:15px}.sub{font-size:19px;margin:16px 0 20px}.hero .acts{flex-direction:column}.hero .acts .btn{text-align:center}}
+@media(max-width:400px){.hero h1.shout{font-size:31px}}
+@media(min-width:861px){.hero h1.shout{font-size:clamp(32px,3.6vw,47px);margin-top:16px}.hero{padding-top:28px}}
 </style>
 </head>
 <body>
@@ -200,13 +211,13 @@ header.off{transform:translateY(-100%)}
 <main id="top">
 <section class="hero"><div class="w">
 <div>
-<div class="big">Очный курс<small>электромонтажа в Грозном</small></div>
-<h1>Прибор стоит в&nbsp;100&nbsp;метрах. <em>Какой кабель протянете?</em></h1>
-<p class="lead">Ошибётесь с сечением — и прибору не хватит напряжения. Выберите ответ и проверьте себя. На курсе такие задачи вы будете решать сами, с расчётом, а не на глаз.</p>
-<div class="call"><p>Приходите и научитесь считать сами. Выберите вечернюю группу и займите место.</p><a class="btn" href="#signup">Записаться на очный курс</a></div>
+<div class="badge"><i></i>Идёт запись в вечерние группы · Грозный</div>
+<h1 class="shout"><span>Очный курс</span> Научитесь рассчитывать электрику и&nbsp;собирать щиты <em>своими руками</em></h1>
+<p class="sub">7 практических занятий: кабель, разводка, щит, поиск неисправностей. Начинаем с основ, опыт не нужен.</p>
+<div class="acts"><a class="btn big-btn" href="#signup">Забронировать место →</a><a class="btn ghost big-btn" href="#program">Программа</a></div>
 </div>
 <div class="quiz">
-<h3>Задача</h3>
+<h3>Прибор стоит в 100 метрах. Какой кабель протянете?</h3>
 <p>На вводе 230 В, прибору нужно не меньше 215 В. Ток 13 А, медный кабель длиной 100 м.</p>
 <svg class="wire" viewBox="0 0 400 76" role="img" aria-label="От щита до прибора 100 метров">
 <rect x="4" y="12" width="44" height="52" rx="6" fill="#1f3a52"/><path d="M29 22 18 41h8l-4 14 13-21h-8z" fill="#7cc4ee"/>
