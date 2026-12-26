@@ -199,6 +199,12 @@ header.off{transform:translateY(-100%)}
 @media(max-width:860px){.badge{font-size:15px}.sub{font-size:19px;margin:16px 0 20px}.hero .acts{flex-direction:column}.hero .acts .btn{text-align:center}}
 @media(max-width:400px){.hero h1.shout{font-size:31px}}
 @media(min-width:861px){.hero h1.shout{font-size:clamp(32px,3.6vw,47px);margin-top:16px}.hero{padding-top:28px}}
+.seats{display:flex;gap:12px;margin:0 0 22px;flex-wrap:wrap}
+.seats div{flex:1;min-width:140px;max-width:220px;background:#fff;border:1px solid #cfe6f6;border-radius:16px;padding:12px 16px;font-size:16px;color:#47617a;box-shadow:0 6px 16px rgba(46,110,160,.12)}
+.seats b{display:block;font-size:26px;color:#1d6fa8}
+.seats .few{border-color:#e8a15a}
+.seats .few b{color:#c25f10}
+@media(min-width:861px){.hero .badge{margin-top:0}.sub{margin:14px 0 16px}.seats{margin-bottom:16px}}
 </style>
 </head>
 <body>
@@ -211,9 +217,10 @@ header.off{transform:translateY(-100%)}
 <main id="top">
 <section class="hero"><div class="w">
 <div>
-<div class="badge"><i></i>Идёт запись в вечерние группы · Грозный</div>
+<div class="badge"><i></i>Набор во второй поток · Грозный</div>
 <h1 class="shout"><span>Очный курс</span> Научитесь рассчитывать электрику и&nbsp;собирать щиты <em>своими руками</em></h1>
 <p class="sub">7 практических занятий: кабель, разводка, щит, поиск неисправностей. Начинаем с основ, опыт не нужен.</p>
+<div class="seats"><div class="few"><b>4 места</b>группа 18:00–20:00</div><div><b>14 мест</b>группа 20:00–22:00</div></div>
 <div class="acts"><a class="btn big-btn" href="#signup">Забронировать место →</a><a class="btn ghost big-btn" href="#program">Программа</a></div>
 </div>
 <div class="quiz">
@@ -325,7 +332,7 @@ header.off{transform:translateY(-100%)}
 <form id="form">
 <input name="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required>
 <input name="contact" placeholder="Телефон или мессенджер" aria-label="Телефон или мессенджер" required>
-<select name="group" aria-label="Предпочтительная группа"><option>Группа 18:00–20:00</option><option>Группа 20:00–22:00</option></select>
+<select name="group" aria-label="Предпочтительная группа"><option value="Группа 18:00–20:00">Группа 18:00–20:00 · осталось 4 места</option><option value="Группа 20:00–22:00">Группа 20:00–22:00 · осталось 14 мест</option></select>
 <button class="btn">Записаться на курс</button>
 <p id="msg" role="status"></p>
 </form>
