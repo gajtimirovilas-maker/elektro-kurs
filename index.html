@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Электромонтаж с расчётом — очный курс в Грозном</title>
+<meta name="description" content="Очный курс электромонтажа в Грозном: выбор кабеля, расчёт падения напряжения, сборка щита и проверка линий. 45 000 ₽, есть рассрочка.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#26282b;--mid:#595d61;--soft:#72767a;--bg:#fff;--alt:#f1f1f2;--line:#dedfe1}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 17px/1.65 'Times New Roman',Tinos,serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+header img{height:40px;display:block;max-width:52vw;object-fit:contain;object-position:left}
+nav{display:flex;gap:28px;font-size:15px;color:var(--mid)}
+.btn{display:inline-block;font:600 15px 'Times New Roman',Tinos,serif;padding:14px 26px;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:2px;cursor:pointer}
+.btn:hover{background:#000}
+.btn.ghost{background:none;color:var(--ink)}
+.btn.ghost:hover{background:var(--alt)}
+header .btn{padding:8px 18px;white-space:nowrap}
+section{padding:104px 0;border-bottom:1px solid var(--line)}
+.alt{background:var(--alt)}
+h1{font-size:clamp(38px,6.4vw,76px);line-height:1.05;letter-spacing:-.03em;font-weight:700;max-width:14ch}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;letter-spacing:-.02em;margin-bottom:40px}
+h3{font-size:19px;line-height:1.35;margin-bottom:8px}
+.label{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:20px}
+.lead{font-size:19px;color:var(--mid);max-width:60ch;margin:28px 0 36px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.facts div{padding:20px 16px 0 0;font-size:14px;color:var(--soft)}
+.facts b{display:block;font-size:24px;color:var(--ink);letter-spacing:-.02em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.two>div{border-top:1px solid var(--ink);padding-top:24px}
+p.m,.two p{color:var(--mid)}
+ol.learn{list-style:none;counter-reset:n}
+ol.learn li{counter-increment:n;display:grid;grid-template-columns:64px 1fr;padding:22px 0;border-top:1px solid var(--line)}
+ol.learn li:before{content:"0" counter(n);color:var(--soft);font-size:14px}
+h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:48px 0 8px}
+h4:first-of-type{margin-top:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:64px 1fr 24px;padding:20px 0;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:400;font-size:22px;line-height:1;justify-self:end}
+details[open] summary:after{content:"–"}
+summary span{color:var(--soft);font-weight:400;font-size:14px}
+details .d{padding:0 0 24px 64px;color:var(--mid);max-width:780px}
+details .d p+p{margin-top:12px}
+.case blockquote{font-size:clamp(24px,3.4vw,38px);line-height:1.3;letter-spacing:-.02em;font-weight:600;max-width:22ch;margin-bottom:32px}
+.case p{max-width:62ch;color:#c9cbcd;margin-top:14px}
+.case{background:var(--ink);color:#fff}
+.case .label{color:#a5a8ab}
+.teach{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:64px;align-items:center}
+.teach img{width:100%;max-width:400px;height:auto;display:block;filter:grayscale(1)}
+.price{font-size:clamp(48px,8vw,96px);font-weight:700;letter-spacing:-.04em;line-height:1}
+form{display:grid;gap:14px;max-width:460px}
+input,select{font:inherit;padding:14px 16px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus{outline:2px solid var(--ink);outline-offset:-1px}
+#msg{font-size:15px;color:var(--mid);min-height:1.6em}
+footer{padding:56px 0;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+footer img{width:170px;display:block;mix-blend-mode:multiply;filter:brightness(1.1) contrast(1.15)}
+@media(max-width:780px){
+nav{display:none}
+section{padding:68px 0}
+.facts{grid-template-columns:1fr 1fr;margin-top:48px}
+.two,.teach{grid-template-columns:1fr;gap:36px}
+summary,ol.learn li{grid-template-columns:40px 1fr 24px}
+ol.learn li{grid-template-columns:40px 1fr}
+details .d{padding-left:40px}
+}
+
+:root{--ink:#1f3a52;--mid:#47617a;--soft:#6f879d;--bg:#ffffff;--alt:#eaf5fd;--line:#cfe6f6;--wine:#1d6fa8;--copper:#1d6fa8;--teal:#1f3a52;--gold:#7cc4ee;--green:#2f6b3f}
+body{font-size:20px;line-height:1.55}
+header{background:rgba(255,255,255,.92)}
+h1,h2,h3{letter-spacing:0}
+h2{color:var(--wine)}
+.label,h4{color:var(--copper);font-size:15px}
+.btn{font-size:18px;background:var(--wine);border-color:var(--wine);border-radius:40px}
+.btn:hover{background:#155a8a}
+.btn.ghost{color:var(--wine)}
+input,select,button{font-family:'Times New Roman',Tinos,serif}
+input,select{border-radius:10px}
+
+.hero{background:linear-gradient(135deg,#1f3a52,#1f3a52 55%,#1f3a52);color:#ffffff;padding:64px 0 72px}
+.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,60px);line-height:1.1}
+.hero h1 em{color:var(--gold)}
+.hero .label{color:var(--gold)}
+.hero .lead{color:#47617a;margin:22px 0 0;font-size:21px}
+.quiz{background:var(--bg);color:var(--ink);border-radius:20px;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.quiz h3{font-size:25px;margin-bottom:6px}
+.wire{width:100%;height:auto;display:block;margin:14px 0}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ans button{font-size:22px;padding:14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+.ans button:hover{border-color:var(--copper)}
+.ans button.ok{background:var(--green);border-color:var(--green);color:#fff}
+.ans button.no{background:var(--wine);border-color:var(--wine);color:#fff}
+#res{margin-top:16px;min-height:3em}
+#res b{display:block;font-size:23px}
+#res a{color:var(--wine);text-decoration:underline}
+
+.strip{background:var(--gold);color:var(--ink);padding:20px 0;border:0}
+.strip .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 32px;font-size:21px;font-weight:700}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border-radius:18px;padding:30px;color:#fff;background:var(--teal);min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.card:nth-child(2),.card:nth-child(6){background:var(--wine)}
+.card:nth-child(3),.card:nth-child(4){background:var(--copper)}
+.card:nth-child(5){background:#4a2e1f}
+.card q{font-size:26px;line-height:1.25;quotes:'«' '»'}
+.card span{font-size:17px;opacity:.85}
+
+ol.learn li{font-size:21px}
+ol.learn li:before{font-size:26px;color:var(--copper)}
+summary{font-size:22px}
+summary span,summary:after{color:var(--copper)}
+summary span{font-size:18px}
+.teach img{filter:none;border-radius:200px 200px 18px 18px;border:6px solid var(--gold)}
+#price{background:var(--wine);color:#fff}
+#price .label{color:var(--gold)}
+#price p{color:#47617a}
+#price .two>div{border-color:var(--gold)}
+#signup{background:var(--alt)}
+footer{background:var(--ink);color:#47617a}
+@media(max-width:860px){
+.hero{padding:36px 0 48px}
+.hero .w,.cards{grid-template-columns:1fr}
+.hero .w{gap:28px}
+.hero .lead{display:none}
+.quiz{padding:20px}
+.card{min-height:0}
+}
+
+.hero{background:var(--ink)}
+.strip{background:var(--alt)}
+.card,.card:nth-child(n){background:#fff;color:var(--ink);border:1px solid var(--line)}
+.card span{color:var(--wine);opacity:1}
+#price{background:var(--ink)}
+.ans button.ok{background:var(--ink);border-color:var(--ink)}
+footer{border-top:1px solid #47617a}
+
+body{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M48 0L96 48 48 48z' fill='%23f4f7fa'/%3E%3Cpath d='M48 0L0 48H48z' fill='%23ffffff'/%3E%3Cpath d='M0 48L48 96V48z' fill='%23f7fafc'/%3E%3Cpath d='M96 48L48 96V48z' fill='%23eaf0f5'/%3E%3C/svg%3E")}
+section,.alt,#signup{background:none;border:0}
+.hero{background:none;color:var(--ink)}
+.hero .label,.label{color:#1d6fa8}
+.hero h1 em{color:#2f8fd0}
+.quiz,.card,.card:nth-child(n),#program .w,#faq .w,#teacher .teach,ol.learn,.two>div,#price .two>div{background:#fff}
+.quiz,.card,.card:nth-child(n),#program .w,#faq .w,#teacher .teach,ol.learn,.two>div,#price .two>div{border:1px solid #dcebf6;border-radius:20px;box-shadow:0 18px 40px rgba(46,110,160,.16),0 3px 8px rgba(46,110,160,.10),inset 0 1px 0 #fff}
+#program .w,#faq .w,#teacher .teach{padding:40px}
+ol.learn{padding:8px 32px}
+ol.learn li:first-child{border-top:0}
+.two>div,#price .two>div{padding:30px}
+.strip{background:linear-gradient(180deg,#e4f4fe,#bfe2f8);box-shadow:0 10px 24px rgba(46,110,160,.18),inset 0 2px 0 #fff}
+.btn{background:linear-gradient(180deg,#3f9fdd,#1d6fa8);border:0;box-shadow:0 8px 18px rgba(29,111,168,.3),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn:hover{background:#1d6fa8}
+.btn.ghost{background:#fff;color:#1d6fa8;box-shadow:0 8px 18px rgba(46,110,160,.16)}
+.ans button{box-shadow:0 5px 12px rgba(46,110,160,.14)}
+#price{background:none;color:var(--ink)}
+#price .label{color:#1d6fa8}
+.teach img{border-color:#cfeafc;box-shadow:0 18px 36px rgba(46,110,160,.22)}
+footer{background:#eaf5fd;border-top:1px solid #cfe6f6}
+@media(max-width:780px){#program .w,#faq .w{margin:0 12px;padding:24px 18px}#teacher .teach{margin:0 12px;padding:22px}}
+
+.big{font-size:clamp(44px,7vw,84px);line-height:1;font-weight:700;text-transform:uppercase;color:#1d6fa8;margin-bottom:28px}
+.big small{display:block;font-size:.34em;color:var(--ink);margin-top:10px;letter-spacing:.04em}
+.hero h1{font-size:clamp(30px,3.6vw,46px)}
+.call{margin-top:28px}
+.call p{font-size:23px;font-weight:700;margin-bottom:16px;max-width:30ch}
+.call .btn{font-size:23px;padding:18px 36px}
+@media(max-width:860px){.big{margin-bottom:18px}.call{margin-top:18px}.call p{font-size:20px}.call .btn{display:block;text-align:center;font-size:21px}}
+.hero .lead{display:none}
+.big{font-size:clamp(40px,5.2vw,70px);white-space:nowrap}
+@media(min-width:861px){.hero{padding:40px 0 56px}}
+@media(max-width:400px){.big{font-size:38px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a href="#top"><img src="img/logo.svg" alt="Электромонтаж с расчётом"></a>
+<nav><a href="#program">Программа</a><a href="#teacher">Преподаватель</a><a href="#price">Стоимость</a><a href="#faq">Вопросы</a></nav>
+<a class="btn" href="#signup">Записаться</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w">
+<div>
+<div class="big">Очный курс<small>электромонтажа в Грозном</small></div>
+<h1>Прибор стоит в&nbsp;100&nbsp;метрах. <em>Какой кабель протянете?</em></h1>
+<p class="lead">Ошибётесь с сечением — и прибору не хватит напряжения. Выберите ответ и проверьте себя. На курсе такие задачи вы будете решать сами, с расчётом, а не на глаз.</p>
+<div class="call"><p>Приходите и научитесь считать сами. Выберите вечернюю группу и займите место.</p><a class="btn" href="#signup">Записаться на очный курс</a></div>
+</div>
+<div class="quiz">
+<h3>Задача</h3>
+<p>На вводе 230 В, прибору нужно не меньше 215 В. Ток 13 А, медный кабель длиной 100 м.</p>
+<svg class="wire" viewBox="0 0 400 76" role="img" aria-label="От щита до прибора 100 метров">
+<rect x="4" y="12" width="44" height="52" rx="6" fill="#1f3a52"/><path d="M29 22 18 41h8l-4 14 13-21h-8z" fill="#7cc4ee"/>
+<path d="M48 38C110 70 160 6 220 38s90 24 130 0" fill="none" stroke="#1d6fa8" stroke-width="5"/>
+<circle cx="372" cy="38" r="22" fill="#1d6fa8"/><text x="372" y="45" text-anchor="middle" font-size="20" fill="#fff">?В</text>
+<text x="200" y="72" text-anchor="middle" font-size="17" fill="#47617a">100 метров</text>
+</svg>
+<div class="ans"><button type="button" data-s="1.5">1,5 мм²</button><button type="button" data-s="2.5">2,5 мм²</button><button type="button" data-s="4">4 мм²</button><button type="button" data-s="6">6 мм²</button></div>
+<div id="res" role="status"></div>
+</div>
+</div></section>
+
+<section class="strip"><div class="w"><span>7–8 занятий теории</span><span>7 занятий практики</span><span>Вечерние группы: 18:00 и 20:00</span><span>45 000 ₽, есть рассрочка</span></div></section>
+
+<section><div class="w">
+<h2>А на эти вопросы ответите?</h2>
+<div class="cards">
+<div class="card"><q>Почему горит клемма, хотя автомат не сработал?</q><span>Теория: мощность, энергия и нагрев</span></div>
+<div class="card"><q>Что происходит в квартирах, если теряется нейтраль?</q><span>Теория: трёхфазная сеть</span></div>
+<div class="card"><q>Почему кабель подходит по току, но не подходит по напряжению?</q><span>Теория: падение напряжения</span></div>
+<div class="card"><q>Чем УЗО отличается от автомата?</q><span>Теория: заземление и УЗО</span></div>
+<div class="card"><q>Линия не работает. С чего начинать проверку?</q><span>Практика: монтаж и поиск неисправности</span></div>
+<div class="card"><q>Почему два «одинаковых» стабилизатора работают по-разному?</q><span>Практика: подбор стабилизатора</span></div>
+</div>
+<div class="acts" style="margin-top:36px"><a class="btn" href="#signup">Хочу разобраться</a><a class="btn ghost" href="#program">Посмотреть программу</a></div>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>Кому подойдёт курс</h2>
+<div class="two">
+<div><h3>Начинающим</h3><p>Нужна опора в физике и расчётах, прежде чем переходить к монтажу. Начинаем с математики для электрика, без требования помнить школьные формулы наизусть.</p></div>
+<div><h3>Практикующим монтажникам</h3><p>Уже работаете с проводкой и щитами, но хотите обосновывать выбор сечения и защиты, разбираться с просадкой напряжения и понимать причины неисправностей.</p></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Что вы будете уметь</h2>
+<ol class="learn">
+<li>Считать ток нагрузки и распределять потребителей по линиям и фазам. Понимать, чем различаются амперы, киловатты и киловатт-часы.</li>
+<li>Подбирать сечение кабеля по нагрузке, условиям прокладки и допустимому падению напряжения, а не по правилу «мы всегда так делаем».</li>
+<li>Рассчитывать потери энергии в линии, отличать нагрев всей жилы от перегрева одного контакта, оценивать расход энергии и время нагрева воды.</li>
+<li>Составлять схему разводки, рассчитывать и комплектовать щит, разбираться в назначении автомата, УЗО и заземления, проверять линии и искать причину неполадки.</li>
+<li>Подбирать стабилизатор по нагрузке и фактическому напряжению сети. Объяснять, почему замер на объекте может не совпасть с расчётом.</li>
+</ol>
+</div></section>
+
+<section id="program" class="alt"><div class="w">
+<h2>Программа</h2>
+<h4>Теория</h4>
+<details><summary><span>01</span>Математика для электрика</summary><div class="d"><p>Переводить единицы, читать исходные данные, выражать неизвестную величину из формулы и проверять порядок ответа.</p><p>Как не перепутать ватты с киловаттами и мощность с расходом энергии? Мощность сравниваем со скоростью, энергию — с пройденным расстоянием.</p></div></details>
+<details><summary><span>02</span>Заряд, поле, потенциал и напряжение</summary><div class="d"><p>Электрическое поле, напряжённость, потенциал, напряжение и работа поля. Почему напряжение всегда измеряют между двумя точками.</p><p>Что означают 230 В в розетке? Может ли напряжение быть, а тока не быть? Объясняем на электрической «горке» и показываем, где аналогия перестаёт работать.</p></div></details>
+<details><summary><span>03</span>Сила тока, сопротивление и закон Ома</summary><div class="d"><p>Считать ток и сопротивление, учитывать материал, длину и сечение жилы. Сравниваем медь и алюминий.</p><p>Почему длинная линия ведёт себя иначе, чем короткая? Можно ли заменить алюминий медью и как доказать, что замена подходит?</p></div></details>
+<details><summary><span>04</span>Мощность, энергия и нагрев</summary><div class="d"><p>Мощность, киловатт-часы, тепловые потери и время нагрева. Закон Джоуля–Ленца и нагрев кабеля и контактов, теплоёмкость и нагрев воды.</p><p>Почему горит клемма, хотя автомат не сработал? Всегда ли бойлер на 3 кВт тратит больше энергии, чем бойлер на 2,5 кВт?</p></div></details>
+<details><summary><span>05</span>Соединения, падение напряжения и аварийные режимы</summary><div class="d"><p>Законы Кирхгофа, последовательные и параллельные цепи, просадка на линии, перегрузка и короткое замыкание, проверка петли «фаза–ноль».</p><p>Если прибору нужно не меньше 215 В, какую часть напряжения может потерять линия? Почему кабель подходит по току и не подходит по падению напряжения?</p></div></details>
+<details><summary><span>06</span>Переменный ток, индукция и мощность</summary><div class="d"><p>Синусоида, действующее значение и амплитуда, индукция, индуктивность и ёмкость, активная, реактивная и полная мощность, коэффициент мощности.</p><p>Почему 230 В — не вершина синусоиды? Почему двигатель и нагреватель одинаковой мощности потребляют разный ток?</p></div></details>
+<details><summary><span>07</span>Трёхфазная сеть, заземление и УЗО</summary><div class="d"><p>Фазное и линейное напряжение, «звезда» и «треугольник», перекос фаз, обрыв нейтрали, назначение заземления и УЗО.</p><p>Почему между фазами около 400 В, а не 460 В? Чем УЗО отличается от автомата?</p></div></details>
+<details><summary><span>08</span>Закрепление — если потребуется группе</summary><div class="d"><p>Разберём ошибки в расчётах и повторим сложные темы перед практикой.</p></div></details>
+<h4>Практика</h4>
+<details><summary><span>01</span>Выбор и прокладка кабеля</summary><div class="d"><p>Читать маркировку, сравнивать типы кабелей и выбирать вариант под нагрузку, длину и условия прокладки. Кейс: одна нагрузка, две разные трассы.</p></div></details>
+<details><summary><span>02</span>Разводка в жилых и коммерческих помещениях</summary><div class="d"><p>Определять количество линий, группировать потребителей и составлять схему по плану помещения.</p></div></details>
+<details><summary><span>03</span>Расчёт, комплектация и сборка щита</summary><div class="d"><p>Связывать расчёт нагрузки и выбор кабеля с выбором защиты, читать и собирать щит по учебной схеме.</p></div></details>
+<details><summary><span>04</span>Чистовой монтаж и проверка линий</summary><div class="d"><p>Завершать монтаж, проверять подключённые линии и последовательно искать неисправность: от симптома к проверяемой причине.</p></div></details>
+<details><summary><span>05</span>Самостоятельный расчёт щита</summary><div class="d"><p>Превращать список нагрузок и план помещения в схему и перечень комплектующих. Каждый предлагает свой вариант и обосновывает выбор.</p></div></details>
+<details><summary><span>06</span>Стабилизатор: принцип работы и подбор</summary><div class="d"><p>Учитывать суммарную нагрузку, фактическое напряжение сети и характеристики устройства, разбирать схему подключения.</p></div></details>
+<details><summary><span>07</span>Сверяем расчёт с измерениями</summary><div class="d"><p>Искать причину расхождений: длину, действительную нагрузку, температуру проводника, состояние соединений и напряжение на вводе.</p></div></details>
+</div></section>
+
+<section id="teacher"><div class="w teach">
+<img src="img/teacher.jpg" alt="Ильяс Ризванович Гайтимиров" width="900" height="1200">
+<div>
+<div class="label">Кто ведёт</div>
+<h2>Ильяс Ризванович Гайтимиров</h2>
+<h3>Преподаватель ФСПО ГГНТУ</h3>
+<p class="m">«Объясняю электротехнику через ситуации, знакомые монтажнику: в длинной линии просело напряжение, соединение греется, а автомат не отключается, или нужно обосновать, почему выбрано именно это сечение».</p>
+</div>
+</div></section>
+
+<section id="price" class="alt"><div class="w two">
+<div><div class="label">Полный курс</div><div class="price">45 000 ₽</div><p style="margin-top:16px">Есть рассрочка. Условия уточняются при записи.</p></div>
+<div><h3>Очно, Грозный</h3><p>ул. Шейха Алимитаева<br>7–8 занятий теории и 7 занятий практики<br>Занятие длится два часа<br>Группа 1: 18:00–20:00<br>Группа 2: 20:00–22:00</p></div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>Частые вопросы</h2>
+<details><summary><span></span>Можно прийти без опыта?</summary><div class="d">Да. Начинаем с основ, постепенно переходим к расчётам, выбору кабеля и работе со щитом.</div></details>
+<details><summary><span></span>Я уже занимаюсь монтажом. Что мне даст курс?</summary><div class="d">Сможете обосновывать выбор кабеля и защиты, разбирать просадку напряжения по участкам и отличать проблему нагрузки от проблемы в соединении.</div></details>
+<details><summary><span></span>Будет ли настоящая практика?</summary><div class="d">Да, практических занятий семь: разводка, комплектация и сборка щита, проверка линий, поиск неисправностей и подбор стабилизатора.</div></details>
+<details><summary><span></span>Можно ли оплатить частями?</summary><div class="d">Да, есть рассрочка. Условия уточняются при записи.</div></details>
+</div></section>
+
+<section id="signup" class="alt"><div class="w two">
+<div><h2>Выберите удобное время и оставьте заявку</h2><p>Очные занятия в Грозном. Полный курс 45 000 ₽, есть рассрочка.</p></div>
+<div>
+<form id="form">
+<input name="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required>
+<input name="contact" placeholder="Телефон или мессенджер" aria-label="Телефон или мессенджер" required>
+<select name="group" aria-label="Предпочтительная группа"><option>Группа 18:00–20:00</option><option>Группа 20:00–22:00</option></select>
+<button class="btn">Записаться на курс</button>
+<p id="msg" role="status"></p>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="w">
+<div>Электромонтаж с расчётом · Грозный, ул. Шейха Алимитаева</div>
+</div></footer>
+<script>
+// Задача: падение напряжения = 2 · 0,0175 · 100 м · 13 А / сечение (медь, 20 °C)
+const res = document.getElementById('res');
+document.querySelectorAll('.ans button').forEach(btn => btn.addEventListener('click', () => {
+  const s = +btn.dataset.s, drop = 45.5 / s, u = 230 - drop;
+  const f = x => x.toFixed(1).replace('.', ',');
+  document.querySelectorAll('.ans button').forEach(x => x.className = '');
+  btn.className = s === 4 ? 'ok' : 'no';
+  const head = s === 4 ? 'Верно!' : s > 4 ? 'Работать будет, но есть вариант экономнее.' : 'Напряжения не хватит.';
+  res.innerHTML = '<b>' + head + '</b>Потеря ' + f(drop) + ' В, до прибора дойдёт ' + f(u) + ' В. ' +
+    (s === 4 ? 'Это наименьшее подходящее сечение из четырёх. ' : '') + '<a href="#signup">Научиться считать так же</a>';
+}));
+</script>
+<script>
+// Адрес приёма заявок (Apps Script и т. п.). Пока пуст — заявки никуда не уходят.
+const LEAD_URL = '';
+document.getElementById('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const msg = document.getElementById('msg');
+  if (!LEAD_URL) { msg.textContent = 'Приём заявок ещё не подключён.'; return; }
+  try {
+    await fetch(LEAD_URL, {method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(e.target))});
+    e.target.reset(); msg.textContent = 'Заявка отправлена.';
+  } catch { msg.textContent = 'Не удалось отправить. Попробуйте ещё раз.'; }
+});
+</script>
+</body>
+</html>
