@@ -1,0 +1,73 @@
+@font-face {
+  font-family: ElectroCormorant;
+  src: url('assets/CormorantGaramond_700Bold.woff') format('woff');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: ElectroCormorant;
+  src: url('assets/CormorantGaramond_700Bold_Italic.woff') format('woff');
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: ElectroManrope;
+  src: url('assets/Manrope_700Bold.woff') format('woff');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+.el-hero {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  isolation: isolate;
+  background: #0d131b;
+  overflow: hidden;
+}
+.el-hero picture, .el-hero picture img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+.el-hero picture img { aspect-ratio: 1983 / 793; }
+.el-hero .el-hero__title {
+  position: absolute;
+  top: 49.55864%;
+  left: 50.42864%;
+  width: 38.32577%;
+  max-width: none;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 1;
+  font-family: ElectroCormorant, "Cormorant Garamond", "Times New Roman", serif;
+  font-style: normal;
+  font-weight: 700;
+  text-align: center;
+  text-transform: none;
+  text-shadow: none;
+}
+.el-hero .el-hero__title svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  text-rendering: geometricPrecision;
+  font-kerning: normal;
+}
+.el-hero .el-hero__label { font-family: ElectroManrope, Manrope, Arial, sans-serif; }
+@media (max-width: 760px) {
+  .el-hero picture img { aspect-ratio: 1080 / 1350; }
+  .el-hero .el-hero__title { width: 97.81481%; top: 71.48148%; left: 50%; }
+}
