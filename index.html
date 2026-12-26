@@ -211,6 +211,12 @@ header.off{transform:translateY(-100%)}
 .videos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .videos video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#0d131b;box-shadow:0 12px 28px rgba(46,110,160,.18)}
 @media(max-width:780px){.videos{grid-template-columns:1fr 1fr;gap:10px}.videos video{border-radius:12px}}
+
+#form .agree{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4;text-align:left;cursor:pointer}
+#form .agree input{width:20px;height:20px;min-width:20px;margin:0;padding:0;flex:none;accent-color:#1d6fa8}
+#form .pd{font-size:14px;color:#47617a;text-align:left}
+#form .pd summary{cursor:pointer;text-decoration:underline}
+#form .pd p{margin:8px 0 0;font-size:14px}
 </style>
 <link rel="stylesheet" href="electro.css">
 </head>
@@ -398,6 +404,8 @@ header.off{transform:translateY(-100%)}
 <input name="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required>
 <input name="contact" type="tel" inputmode="tel" autocomplete="tel" placeholder="Телефон" aria-label="Телефон" required>
 <select name="group" aria-label="Предпочтительная группа"><option value="Группа 18:00–20:00">Группа 18:00–20:00 · осталось 4 места</option><option value="Группа 20:00–22:00">Группа 20:00–22:00 · осталось 14 мест</option></select>
+<label class="agree"><input type="checkbox" name="agree" required> <span>Согласен(на) на обработку персональных данных: получатель — Гайтимиров Ильяс Ризванович</span></label>
+<details class="pd"><summary>Как используются данные</summary><p>Имя, телефон и выбранная группа нужны только для записи на курс и связи с вами. Заявка приходит через сервисы Google и Telegram. Отозвать согласие и попросить удалить данные можно, обратившись к Гайтимирову И. Р. по адресу: Грозный, ул. Шейха Али Митаева, 43А/18, 2 этаж.</p></details>
 <button class="btn">Записаться на курс</button>
 <p id="msg" role="status"></p>
 </form>
