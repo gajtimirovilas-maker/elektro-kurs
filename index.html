@@ -204,6 +204,8 @@ header.off{transform:translateY(-100%)}
 .seats b{display:block;font-size:26px;color:#1d6fa8}
 .seats .few{border-color:#e8a15a}
 .seats .few b{color:#c25f10}
+.seats .full{background:#f3f4f6;border-color:#d5d9de;box-shadow:none;color:#7a8591}
+.seats .full b{color:#8a939c}
 @media(min-width:861px){.hero .badge{margin-top:0}.sub{margin:14px 0 16px}.seats{margin-bottom:16px}}
 
 .el-hero{padding:0!important}
@@ -275,7 +277,7 @@ header.off{transform:translateY(-100%)}
 <div>
 <div class="badge"><i></i>Набор во второй поток · Грозный</div>
 <p class="sub">7 практических занятий: кабель, разводка, щит, поиск неисправностей. Начинаем с основ, опыт не нужен.</p>
-<div class="seats"><div class="few"><b>4 места</b>группа 18:00–20:00</div><div><b>14 мест</b>группа 20:00–22:00</div></div>
+<div class="seats"><div class="full"><b>Мест нет</b>группа 18:00–20:00</div><div><b>14 мест</b>группа 20:00–22:00</div></div>
 <div class="acts"><a class="btn big-btn" href="#signup">Забронировать место →</a><a class="btn ghost big-btn" href="#program">Программа</a></div>
 </div>
 <div class="quiz">
@@ -406,7 +408,7 @@ header.off{transform:translateY(-100%)}
 <form id="form">
 <input name="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required>
 <input name="contact" type="tel" inputmode="tel" autocomplete="tel" placeholder="Телефон" aria-label="Телефон" required>
-<select name="group" aria-label="Предпочтительная группа"><option value="Группа 18:00–20:00">18:00–20:00 · осталось 4 места</option><option value="Группа 20:00–22:00">20:00–22:00 · осталось 14 мест</option></select>
+<select name="group" aria-label="Предпочтительная группа"><option value="Группа 18:00–20:00" disabled>18:00–20:00 · мест нет</option><option value="Группа 20:00–22:00" selected>20:00–22:00 · осталось 14 мест</option></select>
 <label class="agree"><input type="checkbox" name="agree" required> <span>Согласен(на) на обработку персональных данных: получатель — Гайтимиров Ильяс Ризванович</span></label>
 <details class="pd"><summary>Как используются данные</summary><p>Имя, телефон и выбранная группа нужны только для записи на курс и связи с вами. Заявка приходит через сервисы Google и Telegram. Отозвать согласие и попросить удалить данные можно, обратившись к Гайтимирову И. Р. по адресу: Грозный, ул. Шейха Али Митаева, 43А/18, 2 этаж.</p></details>
 <button class="btn">Записаться на курс</button>
